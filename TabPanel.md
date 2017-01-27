@@ -14,4 +14,4 @@ Controller: TabPanel
 
 And here's the result:
 
-![https://github.com/nandod/kitto/blob/wiki/TabPanel.png](https://github.com/nandod/kitto/blob/wiki/TabPanel.png)
+![https://github.com/EtheaDev/kitto/wiki/images/TabPanel.png](https://github.com/EtheaDev/kitto/wiki/images/TabPanel.png)

@@ -12,7 +12,7 @@ ImageName: user
 
 And here's the result:
 
-![https://github.com/nandod/kitto/blob/wiki/StatusBar.png](https://github.com/nandod/kitto/blob/wiki/StatusBar.png)
+![https://github.com/EtheaDev/kitto/wiki/images/StatusBar.png](https://github.com/EtheaDev/kitto/wiki/images/StatusBar.png)
 
 Note that the content can be translated:
 ```

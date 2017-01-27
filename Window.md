@@ -13,4 +13,4 @@ Controller: Window
 
 And here's the result, a Window centered into browser page:
 
-![https://github.com/nandod/kitto/blob/wiki/Window.png](https://github.com/nandod/kitto/blob/wiki/Window.png)
+![https://github.com/EtheaDev/kitto/wiki/images/Window.png](https://github.com/EtheaDev/kitto/wiki/images/Window.png)

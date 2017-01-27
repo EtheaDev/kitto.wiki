@@ -38,4 +38,4 @@ Pagebreak: Other Info
 FieldSet:
 .....
 ``` 
-![StandAloneForm.png](https://github.com/nandod/kitto/blob/wiki/StandAloneForm.png)
+![StandAloneForm.png](https://github.com/EtheaDev/kitto/wiki/images/StandAloneForm.png)

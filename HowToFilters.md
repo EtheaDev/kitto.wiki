@@ -15,7 +15,7 @@ Folder: Tables
     Model: OPERATOR_ROLE
     DisplayLabel: Operator Roles
 ```
-![BuildInFilter.png](https://github.com/nandod/kitto/blob/wiki/BuildInFilter.png)
+![BuildInFilter.png](https://github.com/EtheaDev/kitto/wiki/images/BuildInFilter.png)
 
 
 ### Filters in List Controller  ###
