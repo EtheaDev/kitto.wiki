@@ -12,8 +12,10 @@ Kitto was designed by Nando Dessena and its development is sponsored by [Ethea](
 
 Start [here](Kitto%20at%20a%20glance) for further information.
 
-Visit [this site](http://kitto.ethea.it) for online demos.
+Visit [this site](https://kitto.ethea.it) for online demos.
 
-If you feel like discussing Kitto, you can join the [discussion group](https://groups.google.com/forum/#!forum/kitto-discuss) or follow the [blog](http://kittoing.blogspot.it/).
+Kitto supports Delphi versions from XE3 to 10.4
+
+![Delphi 10.4 Sydney Support](https://github.com/EtheaDev/kitto/wiki/images/SupportingDelphi.jpg)
 
 Happy Kittoing!
