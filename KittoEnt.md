@@ -1,0 +1,1 @@
+Kitto Enteprise is the commercial version of Kitto, that contains [KIDE: the Kitto IDE](KittoEntKIDE) and some other enterprise components (like ReportBuilder and Flexcel support for reports and exports).
