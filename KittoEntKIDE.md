@@ -1,11 +1,11 @@
 # Introduction #
 
-Kitto Enterprise includes KIDE, the Kitto IDE to speed up development of Kitto applications.
+Kitto Enpterise includes also KIDE, the Kitto IDE to speed up development of Kitto applications.
 
+![KIDE - Kitto IDE](https://ethea.it/wp-content/uploads/2021/12/MainForm.jpg)
 
 # Details #
 
 KIDE is a tool to ease and speed up the development of Kitto applications. KIDE is an IDE with GUI wizards, automatic syntax checking and verification, database reverse engineering and so on.
-KIDE is available only through the commercial license of Kitto Enterprise.
 
-![KIDE - Kitto IDE](https://ethea.it/wp-content/uploads/2021/12/MainForm.jpg)
+[Visit Kide Help Guide](http://ethea.it/docs/kitto/en/Kide2/Help/Index.htm)
