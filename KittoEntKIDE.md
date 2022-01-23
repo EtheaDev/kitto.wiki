@@ -1,6 +1,6 @@
 # Introduction #
 
-Kitto Enpterise includes also KIDE, the Kitto IDE to speed up development of Kitto applications.
+Kitto Enterprise includes also KIDE, the Kitto IDE to speed up development of Kitto applications.
 
 ![KIDE - Kitto IDE](https://ethea.it/wp-content/uploads/2021/12/MainForm.jpg)
 
